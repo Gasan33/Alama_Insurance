@@ -1,0 +1,101 @@
+import 'package:flutter/material.dart';
+
+class TColors {
+  TColors._();
+
+  // App Basic Colors
+  static const Color primary = Color(0xFFF9A130);
+  static const Color secondary = Color(0xFFFDF4E9);
+  static const Color accent = Color(0xFFEA0028);
+  static const Color secondaryAccent = Color(0xFFEA0028);
+
+  // Gradient Colors
+  static const Gradient linerGradient = LinearGradient(
+      begin: Alignment.topCenter,
+      end: Alignment.bottomCenter,
+      colors: [
+        Color(0xFFF9A130),
+        // Color(0xFFFDF4E9),
+        Color(0xFFFFFFFF),
+      ]);
+
+  // Gradient Colors
+  static Gradient darkLinerGradient = const LinearGradient(colors: [
+    TColors.dark,
+    TColors.dark,
+  ]);
+
+  static Gradient darkLinerGradient2 = LinearGradient(colors: [
+    TColors.white.withAlpha((0.1*255).round()),
+    TColors.white.withAlpha((0.1*255).round()),
+  ]);
+
+  static const Gradient linerGradient2 = LinearGradient(
+      begin: Alignment.topCenter,
+      end: Alignment.bottomCenter,
+      colors: [
+        Color(0xFFFABD61),
+        Color(0xFFF18600),
+      ]);
+
+  static const Gradient radialGradient = RadialGradient(
+      // begin: Alignment.topCenter,
+      // end: Alignment.bottomCenter,
+      colors: [
+        Color(0xFFFDF4E9),
+        Color(0xFFF9A130),
+      ]);
+
+  // Text Colors
+  static const Color fontColor = Color(0xFF4D4D4D);
+  static const Color darkFontColor = Color(0xFFB4B7BD);
+
+  static const Color textBlack = Color(0xFF151528);
+  static const Color textGrey = Color(0xFF8F8F8F);
+  static const Color textDarkGrey = Color(0xFF767676);
+  static const Color textWhite = Colors.white;
+
+  // Background Colors
+  static const Color light = Color(0xFFFDFDFD);
+  static const Color dark = Color(0xFF242A38);
+
+  //static const Color dark=Color(0xFF303749);
+
+  // Background Container Colors
+  static const Color lightContainer = Color(0xFFF6F6F6);
+  static Color darkContainer = const Color(0xFF303749);
+  static Color blackContainer = const Color(0xFF242937);
+
+  // Border Colors
+  static const Color darkPrimaryBorderColor = Color(0xff00478e);
+  static const Color lightPrimaryBorderColor = Color(0xFFDDDDDD);
+  static const Color lightSecondaryBorderColor = Color(0xFFE6E6E6);
+  static const Color lightTextFieldBorderColor = Color(0xFF9C9C9C);
+
+  // Icons Color
+  static const Color darkIconColor = Color(0xFFF18600);
+  static const Color lightIconColor = Color(0xFFF9A130);
+  static const Color secondaryIconColor = Color(0xFF042E60);
+
+  // Error and Validation Colors
+  static const Color error = Color(0xFFD32F2F);
+  static const Color success = Color(0xFF388E3C);
+  static const Color warning = Color(0xFFF57C00);
+  static const Color info = Color(0xFF1976D2);
+
+  // Neutral Shades
+  static const Color black = Color(0xFF232323);
+  static const Color black1 = Color(0xFF4C4C4C);
+  static const Color black2 = Color(0xFF4D4D4D);
+  static const Color red = Color(0xFFEA0028);
+  static const Color redWithOpacity = Color(0xFFFB6E6E);
+  static const Color darkerGrey = Color(0xFF4F4F4F);
+  static const Color darkGrey = Color(0xFF939393);
+  static const Color grey = Color(0xFFB4B7BD);
+  static const Color softGrey = Color(0xFFF4F4F4);
+  static const Color lightGrey = Color(0xFFF9F9F9);
+  static const Color white = Color(0xFFFFFFFF);
+  static const Color blue = Color(0xFF001FB6);
+  static const Color lightBlue = Color(0xFFEAF7F4);
+  static const Color green = Color(0xFF43D827);
+}

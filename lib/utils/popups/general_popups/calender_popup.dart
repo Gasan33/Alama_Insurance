@@ -1,0 +1,82 @@
+import 'package:alama/utils/constants/icons_strings.dart';
+import 'package:syncfusion_flutter_datepicker/datepicker.dart';
+
+import '../../../data/services/exporter.dart';
+import 'primary_popup_container.dart';
+
+class CalenderPopUpForm extends StatelessWidget {
+  const CalenderPopUpForm(
+      {super.key,
+      required this.title,
+      required this.subTitle,
+      required this.buttonText,
+      this.onPressed,
+      this.onSelectedDate,
+      this.initialSelectedDate,
+      this.endSelectedDate,
+      this.dateRangePickerSelectionMode = DateRangePickerSelectionMode.single,
+      this.enablePastDates = false,
+      this.maxDate,
+      this.headIcon, this.minDate});
+
+  final String title, subTitle, buttonText;
+  final String? headIcon;
+  final VoidCallback? onPressed;
+  final DateTime? initialSelectedDate, endSelectedDate, maxDate,minDate;
+  final DateRangePickerSelectionMode dateRangePickerSelectionMode;
+  final bool enablePastDates;
+  final void Function(DateRangePickerSelectionChangedArgs)? onSelectedDate;
+
+  @override
+  Widget build(BuildContext context) {
+    return PrimaryPopupContainer(
+      headIcon: headIcon ?? TIcons.calenderPermissionsIcon,
+      title: title,
+      subTitle: subTitle,
+      buttonText: buttonText,
+      onPressed: onPressed,
+      child: TRoundedContainer(
+        isGradient: false,
+        showBorder: true,
+        padding: const EdgeInsets.all(TSizes.sm),
+        margin: const EdgeInsets.all(TSizes.sm),
+        height: TDeviceUtils.getScreenHeight() * 0.35,
+        width: double.infinity,
+        child: SfDateRangePicker(
+          maxDate: maxDate,
+          minDate: minDate,
+          navigationMode: DateRangePickerNavigationMode.snap,
+          backgroundColor: Colors.transparent,
+          allowViewNavigation: true,
+          enablePastDates: enablePastDates,
+          onSelectionChanged: onSelectedDate,
+          startRangeSelectionColor: TColors.primary,
+          endRangeSelectionColor: TColors.primary,
+          rangeSelectionColor: TColors.primary.withAlpha((0.4*255).round()),
+          initialDisplayDate: initialSelectedDate,
+          showNavigationArrow: true,
+          initialSelectedRange:
+              PickerDateRange(initialSelectedDate, endSelectedDate),
+          initialSelectedDate: initialSelectedDate,
+          monthCellStyle: DateRangePickerMonthCellStyle(
+              specialDatesTextStyle: Theme.of(context).textTheme.headlineLarge,
+              blackoutDateTextStyle: Theme.of(context).textTheme.titleLarge,
+              textStyle: Theme.of(context).textTheme.titleLarge),
+          headerStyle: const DateRangePickerHeaderStyle(
+            backgroundColor: Colors.transparent,
+          ),
+          // headerHeight: 48,
+          // yearCellStyle: DateRangePickerYearCellStyle(
+          //     textStyle: Theme.of(context).textTheme.titleLarge),
+          todayHighlightColor: TColors.primary,
+          selectionColor: TColors.primary,
+          view: DateRangePickerView.month,
+          selectionMode: dateRangePickerSelectionMode,
+          monthViewSettings: const DateRangePickerMonthViewSettings(
+            firstDayOfWeek: 1,
+          ),
+        ),
+      ),
+    );
+  }
+}

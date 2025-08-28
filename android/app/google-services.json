@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "55578739613",
+    "project_id": "alama-b2aff",
+    "storage_bucket": "alama-b2aff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:55578739613:android:dac86c2466120e44f1e574",
+        "android_client_info": {
+          "package_name": "com.alama.alama"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgLDf7T06Exfgh2b7n8V18siwHo7cud2I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
